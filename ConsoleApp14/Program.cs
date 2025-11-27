@@ -1,0 +1,19 @@
+﻿using System;
+
+class Program
+{
+    static void Main()
+    {
+        int liczba = 15;
+
+        if (liczba > 10 && liczba < 20)
+        {
+            Console.WriteLine("Liczba w przedziale");
+        }
+
+        else
+        {
+            Console.WriteLine("Liczba poza przedziałem");
+        }
+    }
+}
