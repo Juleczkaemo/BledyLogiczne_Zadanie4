@@ -4,7 +4,7 @@ class Program
 {
     static void Main()
     {
-        int liczba = 15;
+        int liczba = 15; //nie ma błędu w tym zadaniu
 
         if (liczba > 10 && liczba < 20)
         {
